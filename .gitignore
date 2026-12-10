@@ -1,0 +1,22 @@
+# Thư viện
+node_modules/
+
+# Biến môi trường (tuyệt đối không đưa lên GitHub)
+.env
+.env.*
+!.env.example
+
+# Kết quả build
+dist/
+build/
+
+# File tải lên khi chạy thử (chỉ giữ lại thư mục rỗng nhờ .gitkeep)
+Backend/uploads/*/*
+!Backend/uploads/*/.gitkeep
+
+# Hệ điều hành, công cụ, log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
