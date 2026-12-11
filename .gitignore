@@ -1,10 +1,14 @@
 # Thư viện
 node_modules/
+**/node_modules/
 
 # Biến môi trường (tuyệt đối không đưa lên GitHub)
 .env
 .env.*
+**/.env
+**/.env.*
 !.env.example
+!**/.env.example
 
 # Kết quả build
 dist/
