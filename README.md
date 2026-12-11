@@ -166,4 +166,7 @@ Tiền tố `/api`, dữ liệu JSON, xác thực bằng header `Authorization: 
 ## Tác giả
 
 1.	Nguyễn Trường Huy (Leader) - 1822000482. Giảng viên hướng dẫn: TS Trần Sơn Hải
-2.	Huỳnh Tiến Đạt -1822040584
+2. Huỳnh Tiến Đạt - 1822040584
+3. Đỗ Ngọc Quân - 1822020710
+4. Vũ Hoàng Thanh - 1822040732
+
